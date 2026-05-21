@@ -1,0 +1,116 @@
+.directory-view {
+  margin-top: var(--space-lg);
+}
+
+.search-bar-container {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  padding: 0.75rem 1.5rem !important;
+  border-radius: var(--radius-full) !important;
+}
+
+.search-icon {
+  font-size: 1.5rem;
+  color: var(--color-text-muted);
+}
+
+.search-input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  padding: 0.5rem 0;
+  font-size: 1rem;
+}
+
+.doctor-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  height: 100%;
+}
+
+.doctor-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.doctor-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-md);
+  object-fit: cover;
+  background: var(--color-bg-tertiary);
+}
+
+.doctor-info-basic {
+  flex: 1;
+}
+
+.doctor-name {
+  font-weight: 700;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.verified-badge {
+  color: var(--color-success);
+  font-size: 1.2rem;
+}
+
+.doctor-specialty {
+  font-size: 0.85rem;
+  color: var(--color-cyan-light);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.doctor-meta {
+  display: flex;
+  gap: var(--space-md);
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+.meta-item {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.doctor-bio {
+  font-size: 0.9rem;
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  height: 4.5em;
+}
+
+.doctor-actions {
+  margin-top: auto;
+}
+
+.btn-full {
+  width: 100%;
+}
+
+.loading-pax {
+  padding: 3rem;
+  text-align: center;
+  color: var(--color-text-muted);
+  font-style: italic;
+}
+
+.empty-state {
+  padding: 4rem;
+  text-align: center;
+  color: var(--color-text-muted);
+}

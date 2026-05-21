@@ -1,0 +1,99 @@
+.verification-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-md);
+  border: 1px solid;
+  font-size: 0.875rem;
+  transition: all var(--transition-base);
+}
+
+.verification-icon {
+  font-size: 1.25rem;
+  display: flex;
+  align-items: center;
+}
+
+.verification-label {
+  font-weight: 600;
+  display: block;
+  line-height: 1.3;
+}
+
+.verification-sublabel {
+  font-size: 0.75rem;
+  opacity: 0.7;
+  display: block;
+}
+
+/* Verified */
+.verification-verified {
+  background: var(--color-success-bg);
+  border-color: var(--color-success-border);
+  color: var(--color-success);
+  animation: pulse-cyan 3s ease-in-out infinite;
+}
+
+.verification-verified .verification-icon {
+  color: var(--color-success);
+  filter: drop-shadow(0 0 6px rgba(16, 185, 129, 0.5));
+}
+
+/* Tampered */
+.verification-tampered {
+  background: var(--color-danger-bg);
+  border-color: var(--color-danger-border);
+  color: var(--color-danger);
+  animation: pulse-danger 1.5s ease-in-out infinite;
+}
+
+.verification-tampered .verification-icon {
+  color: var(--color-danger);
+  filter: drop-shadow(0 0 6px rgba(239, 68, 68, 0.5));
+  animation: shake 0.5s ease-in-out;
+}
+
+/* Pending */
+.verification-pending {
+  background: var(--color-warning-bg);
+  border-color: rgba(245, 158, 11, 0.3);
+  color: var(--color-warning);
+}
+
+.verification-pending .verification-icon {
+  animation: spin 1.5s linear infinite;
+}
+
+/* Unchecked */
+.verification-unchecked {
+  background: rgba(100, 116, 139, 0.08);
+  border-color: rgba(100, 116, 139, 0.2);
+  color: var(--color-text-muted);
+}
+
+/* Sizes */
+.verification-sm {
+  padding: 0.25rem 0.6rem;
+  font-size: 0.75rem;
+}
+
+.verification-sm .verification-icon {
+  font-size: 1rem;
+}
+
+.verification-lg {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  border-radius: var(--radius-lg);
+}
+
+.verification-lg .verification-icon {
+  font-size: 1.75rem;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-3px); }
+  75% { transform: translateX(3px); }
+}

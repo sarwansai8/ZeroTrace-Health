@@ -1,0 +1,68 @@
+.analytics-view {
+  margin-top: var(--space-xl);
+}
+
+.chart-card {
+  padding: var(--space-xl);
+}
+
+.mb-xl { margin-bottom: var(--space-xl); }
+.mb-lg { margin-bottom: var(--space-lg); }
+.mb-xs { margin-bottom: var(--space-xs); }
+.mr-xs { margin-right: var(--space-xs); }
+
+.unit {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  font-weight: 500;
+  margin-left: 2px;
+}
+
+.trend-up {
+  color: var(--color-danger);
+  display: flex;
+  align-items: center;
+}
+
+.trend-down {
+  color: var(--color-success);
+  display: flex;
+  align-items: center;
+}
+
+.trend-stable {
+  color: var(--color-text-muted);
+}
+
+.metrics-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.metric-item span:first-child {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--color-text-secondary);
+}
+
+.metric-item span:last-child {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  color: var(--color-cyan-light);
+}
+
+/* Tooltip Customize */
+.recharts-default-tooltip {
+  background-color: var(--color-bg-card) !important;
+  border: 1px solid var(--color-border) !important;
+  border-radius: var(--radius-md) !important;
+  box-shadow: var(--shadow-md) !important;
+  backdrop-filter: blur(10px);
+}
+
+.recharts-tooltip-label {
+  color: var(--color-text-primary) !important;
+  font-weight: 700 !important;
+  margin-bottom: 4px !important;
+}

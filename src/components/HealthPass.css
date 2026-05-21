@@ -1,0 +1,38 @@
+.health-pass-modal {
+  max-width: 400px !important;
+  padding: var(--space-xl) !important;
+}
+
+.qr-box {
+  background: white;
+  padding: var(--space-lg);
+  border-radius: var(--radius-lg);
+  display: inline-block;
+  margin: var(--space-lg) 0;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+}
+
+.pass-status {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  color: var(--color-text);
+  margin-top: var(--space-md);
+}
+
+.pass-expiry {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  margin-top: 0.25rem;
+}
+
+.alert-info {
+  background: rgba(59, 130, 246, 0.1);
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  color: var(--color-text);
+  padding: var(--space-md);
+  border-radius: var(--radius-md);
+  margin-top: var(--space-xl);
+}

@@ -1,0 +1,42 @@
+.upload-form {
+  max-width: 700px;
+}
+
+.upload-progress {
+  margin: var(--space-lg) 0;
+}
+
+.progress-text {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  margin-top: var(--space-sm);
+  text-align: center;
+}
+
+.upload-success {
+  text-align: center;
+  padding: var(--space-3xl) 0;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.success-icon {
+  font-size: 4rem;
+  color: var(--color-success);
+  margin-bottom: var(--space-lg);
+  filter: drop-shadow(0 0 20px rgba(16, 185, 129, 0.3));
+  animation: float 2s ease-in-out infinite;
+}
+
+.upload-success h2 {
+  margin-bottom: var(--space-sm);
+}
+
+.upload-success > p {
+  margin: 0 auto var(--space-xl);
+}
+
+.success-details {
+  text-align: left;
+  margin-bottom: var(--space-xl);
+}

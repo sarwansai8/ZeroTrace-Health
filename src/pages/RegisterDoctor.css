@@ -1,0 +1,84 @@
+.register-page {
+  padding-top: var(--space-3xl);
+  min-height: 90vh;
+}
+
+.register-header {
+  text-align: center;
+  margin-bottom: var(--space-3xl);
+}
+
+.register-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: var(--space-sm);
+  background: linear-gradient(135deg, var(--color-text-primary), var(--color-cyan));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.register-container {
+  gap: var(--space-3xl);
+  align-items: start;
+}
+
+.register-form .form-section {
+  margin-bottom: var(--space-xl);
+}
+
+.register-form label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  margin-bottom: 0.5rem;
+}
+
+.register-form label svg {
+  color: var(--color-cyan);
+}
+
+.register-info .info-card {
+  margin-bottom: var(--space-xl);
+}
+
+.info-list {
+  padding-left: 1.2rem;
+  margin: var(--space-md) 0;
+}
+
+.info-list li {
+  margin-bottom: var(--space-md);
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+}
+
+.admin-status-box {
+  margin-top: var(--space-xl);
+  padding: var(--space-md);
+  background: rgba(245, 158, 11, 0.05);
+  border: 1px solid rgba(245, 158, 11, 0.2);
+  border-radius: var(--radius-md);
+  font-size: 0.85rem;
+  color: var(--color-warning);
+}
+
+.preview-card {
+  max-width: 100%;
+}
+
+.label-sm {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-text-muted);
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .register-container {
+    grid-template-columns: 1fr;
+  }
+}
